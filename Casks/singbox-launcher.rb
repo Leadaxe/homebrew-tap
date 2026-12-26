@@ -1,6 +1,6 @@
 cask "singbox-launcher" do
-  version "2.5.0"
-  sha256 "c314ecaf30115839dad6972daa95a81c9dea2968be326902dcb61020f08568f0"
+  version "2.5.1"
+  sha256 "a6b4eff6e7826b6ed5887cc8aaf61172d954c291b2db21e8c9eb42d9c229cf9a"
 
   url "https://github.com/Leadaxe/singbox-launcher/releases/download/v#{version}/singbox-launcher-v#{version}-macos.zip"
   name "singbox-launcher"
